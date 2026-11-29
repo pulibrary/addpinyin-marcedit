@@ -8,7 +8,7 @@ A plugin for MarcEdit that allows the user to convert Chinese text in MARC recor
   - This plugin does not need to be installed as Administrator.  It should be installed while logged in as the user that will be using the software.
 2. Create a backup of the MARC record file to be converted.
 3. Convert the file to MRK format (using the MarcBreaker tool in MarcEdit) and open in MarcEditor. The file must be encoded in UTF-8.  For MARC-8 files, use MarcBreaker to convert the file to UTF-8 before running the plugin, then convert it back to MARC-8 afterwards, if needed.
-4. Open the "Plugins" menu and select "AddPinyin". A dialog will appear warning you that the conversion cannot be undone, and that the MRK file will be automatically saved after conversion. (This is why it is important to back the file up). Click "OK".
+4. Open the "Plugins" menu and select "AddPinyin". A dialog will appear warning you that the conversion cannot be undone, and that the MRK file will be automatically saved after conversion. (This is why it is importantly to back the file up). Click "OK".
 5. A dialog will appear asking you which fields to generate romanization for. Certain fields are selected by default. Use the arrow buttons to specify which fields you would like to convert.
 6. Select whether you want the pinyin to be placed in the original field or the corresponding 880, and also whether you want to swap the order of existing parallel fields accordingly.
 7. Click the “Convert” button.
@@ -29,5 +29,5 @@ If you notice any errors or would like to suggest new phrases to be included in 
 ## Sources
 The macro contains a dictionary of Chinese characters and phrases based on three sources:
 - The [Unihan database](http://unicode.org/charts/unihan.html), copyright 1991-2026, Unicode, Inc. Last updated 2025-08-15
-- [CC-CEDICT](http://www.mdbg.net/chinese/dictionary?page=cedict), copyright 202y, MDBG. Last updated 2026-01-31.
+- [CC-CEDICT](http://www.mdbg.net/chinese/dictionary?page=cedict), copyright 2026, MDBG. Last updated 2026-01-31.
 - User feedback.
