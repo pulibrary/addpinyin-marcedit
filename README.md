@@ -18,8 +18,8 @@ A plugin for MarcEdit that allows the user to convert Chinese text in MARC recor
 
 If your institution does not allow non-admin users to run third-party executables, it is also possible to install the plugin by copying the files directly into the MarcEdit settings directory.  Here is how to do it:
 
-1. Identify the MarcEdit settings directory under your user profile. This is likely under `C:\Users\[your_user_id]\AppData\Roaming\`.  Depending on the version you are using, it may be called something like `marcedit`, `marcedit7`, or `marcedit75`.  However, be sure to use the directory that is in all lowercase followed by a number, not any directory with a name like `MarcEdit 7.7 (User)`.  Note that this directory will not appear under your user profile until after you have run MarcEdit for the first time.
-2. Download the following two files to that directory
+1. Identify the MarcEdit settings directory under your user profile. This is likely contained in  `C:\Users\[your_user_id]\AppData\Roaming\`.  Depending on the version you are using, it may be called something like `marcedit`, `marcedit7`, or `marcedit75`.  However, be sure to use the directory that is in all lowercase followed by a number, not any directory with a name like `MarcEdit 7.7 (User)`.  Note that this directory will not appear under your user profile until after you have run MarcEdit for the first time.
+2. Download the following two files to that directory:
  - [Plugin DLL](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/AddPinyin.dll)
  - [Pinyin CSV Dictionary](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/pinyin.csv)
 3. Launch MarcEdit, and confirm that `AddPinyin` appears under the Plugins menu.   
