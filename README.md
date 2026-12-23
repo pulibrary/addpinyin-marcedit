@@ -14,6 +14,16 @@ A plugin for MarcEdit that allows the user to convert Chinese text in MARC recor
 7. Click the “Convert” button.
 8. After romanization is complete, the updated records will be displayed in the MarcEditor. Compile file back to MRC format by opening the “File” menu and selecting “Compile File into MARC”.
 
+### Manual Installation
+
+If your institution does not allow running third-party executables, it is also possible to install the plugin by copying the files directly into the MarcEdit directory.  Here is how to do it:
+
+1. Identify the MarcEdit settings directory under your user profile. This is likely under `C:\Users\[your_user_id]\AppData\Roaming\`.  Depending on the version you are using, it may be called something like `marcedit`, `marcedit7`, or `marcedit75`.  However, be sure to use the directory that is in all lowercase followed by a number, not any directory with a name like `MarcEdit 7.7 (User)`.
+2. Download the following two files to that directory
+   [Plugin DLL](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/AddPinyin.dll)
+   [Pinyin CSV Dictionary](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/pinyin.csv)
+3. Launch MarcEdit, and confirm that `AddPinyin` appears under the Plugins menu.   
+
 ## Functionality
 For each converted field, an 880 field is created containing either the original or romanized text (as specified by the user). A subfield 6 with the appropriate linkage value is automatically added to both the original field and the 880. 
 
