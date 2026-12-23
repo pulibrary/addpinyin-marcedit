@@ -24,7 +24,7 @@ If your institution does not allow non-admin users to run third-party executable
 - However, be sure to use the directory where `marcedit` is in all lowercase, not any directory with a name like `MarcEdit 7.7 (User)`.
 - Also, if you are running MarcEdit 7.5 or higher, use `marcedit75\plugins75`, not `marcedit75\plugins`.
 - Note that this directory will not appear until after you have run MarcEdit for the first time.
-3. Download the following two files to that directory:
+2. Download the following two files to that directory:
  - [Plugin DLL](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/AddPinyin.dll)
  - [Pinyin CSV Dictionary](https://github.com/pulibrary/addpinyin-marcedit/releases/latest/download/pinyin.csv)
 3. Launch MarcEdit, and confirm that `AddPinyin` appears under the Plugins menu.   
